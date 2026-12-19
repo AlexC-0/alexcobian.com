@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>HV Systems | Sistemas de baterías de alto voltaje</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="interfaz.css?v=20261218-1">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="HV Systems inicio" data-label-en="HV Systems home">
+        <span class="brand-mark" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
+        </span>
+        <span class="brand-copy">
+          <strong>HV Systems</strong>
+          <small data-i18n="brand.claim">High Voltage Battery Systems</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú" data-label-en="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal" data-label-en="Main navigation">
+        <div class="nav-map-widget">
+          <button class="nav-map-button" type="button" aria-expanded="false" aria-controls="nav-map-menu">
+            <span class="map-icon" aria-hidden="true"></span>
+            <span data-i18n="nav.map">Mapa web</span>
+          </button>
+          <div id="nav-map-menu" class="nav-map-menu">
+            <div class="mini-orbit" aria-label="Mapa web reducido" data-label-en="Compact site map">
+              <span class="mini-core">
+                <strong>HV</strong>
+                <small data-i18n="orbit.core">Arquitectura modular</small>
+              </span>
+              <span class="mini-ring" aria-hidden="true"></span>
+              <a class="mini-item" href="#productos" data-mini-orbit="products">
+                <span class="section-visual visual-products" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong data-i18n="orbit.products">Productos</strong>
+                <small data-i18n="orbit.productsText">NMC, LFP y BMS con datos clave.</small>
+              </a>
+              <a class="mini-item" href="#aplicaciones" data-mini-orbit="apps">
+                <span class="section-visual visual-apps" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong data-i18n="orbit.apps">Aplicaciones</strong>
+                <small data-i18n="orbit.appsText">Bus, marino, agrícola, VCL, carga y rail.</small>
+              </a>
+              <a class="mini-item" href="#empresa" data-mini-orbit="company">
+                <span class="section-visual visual-company" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong data-i18n="orbit.company">Empresa</strong>
+                <small data-i18n="orbit.companyText">Capacidades para OEMs exigentes.</small>
+              </a>
+              <a class="mini-item" href="#proceso" data-mini-orbit="process">
+                <span class="section-visual visual-process" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong data-i18n="orbit.process">Proceso</strong>
+                <small data-i18n="orbit.processText">Presupuesto, integración y puesta en marcha.</small>
+              </a>
+              <a class="mini-item" href="#documentacion" data-mini-orbit="docs">
+                <span class="section-visual visual-docs" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong data-i18n="orbit.docs">Documentación</strong>
+                <small data-i18n="orbit.docsText">CAD, CAN, HV y puesta en marcha.</small>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="language-widget">
+          <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu" aria-label="Seleccionar idioma" data-label-en="Select language">
+            <span class="planet-icon" aria-hidden="true"></span>
+            <span class="current-lang">ES</span>
+          </button>
+          <div id="language-menu" class="language-menu" role="menu">
+            <button type="button" data-lang="es" role="menuitem">ES Español</button>
+            <button type="button" data-lang="en" role="menuitem">EN English</button>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="section-shell section-block orbit-presentation">
+        <div class="section-heading orbit-heading">
+          <p class="eyebrow" data-i18n="orbit.eyebrow">Mapa de la web</p>
+          <h2 data-i18n="orbit.title">Un recorrido visual por las areas clave.</h2>
+          <p data-i18n="orbit.text">La navegación principal se presenta como una órbita de secciones: productos, aplicaciones, empresa, proceso y documentación. Al pasar sobre cada punto, aparece el contexto sin obligar a entrar todavia.</p>
+        </div>
+        <div class="orbit-stage" aria-label="Mapa visual de secciones" data-label-en="Visual map of sections">
+          <div class="orbit-core">
+            <strong>HV</strong>
+            <span data-i18n="orbit.core">Arquitectura modular</span>
+          </div>
+          <div class="orbit-ring" aria-hidden="true"></div>
+          <a class="orbit-item orbit-products" href="#productos" data-orbit="products">
+            <span class="section-visual visual-products" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong data-i18n="orbit.products">Productos</strong>
+            <small data-i18n="orbit.productsText">NMC, LFP y BMS con datos clave.</small>
+          </a>
+          <a class="orbit-item orbit-apps" href="#aplicaciones" data-orbit="apps">
+            <span class="section-visual visual-apps" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong data-i18n="orbit.apps">Aplicaciones</strong>
+            <small data-i18n="orbit.appsText">Bus, marino, agrícola, VCL, carga y rail.</small>
+          </a>
+          <a class="orbit-item orbit-process" href="#proceso" data-orbit="process">
+            <span class="section-visual visual-process" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong data-i18n="orbit.process">Proceso</strong>
+            <small data-i18n="orbit.processText">Presupuesto, integración y puesta en marcha.</small>
+          </a>
+          <a class="orbit-item orbit-company" href="#empresa" data-orbit="company">
+            <span class="section-visual visual-company" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong data-i18n="orbit.company">Empresa</strong>
+            <small data-i18n="orbit.companyText">Capacidades para OEMs exigentes.</small>
+          </a>
+          <a class="orbit-item orbit-docs" href="#documentacion" data-orbit="docs">
+            <span class="section-visual visual-docs" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong data-i18n="orbit.docs">Documentación</strong>
+            <small data-i18n="orbit.docsText">CAD, CAN, HV y puesta en marcha.</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="hero">
+        <div class="section-shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Sistemas de baterías de alto voltaje</p>
+            <h1 data-i18n="hero.title">Soluciones avanzadas para fabricantes que electrifican aplicaciones exigentes.</h1>
+            <p class="hero-text" data-i18n="hero.text">Arquitecturas modulares, packs en serie, gestión multipack y soporte técnico para OEMs que necesitan integrar batería, comunicación, seguridad y rendimiento desde fases tempranas de diseño.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#productos" data-i18n="hero.products">Ver sistemas</a>
+
+            </div>
+          </div>
+
+          <aside class="hero-system" aria-label="Resumen del sistema" data-label-en="System overview">
+            <div class="system-panel">
+              <span class="system-line line-top"></span>
+              <span class="system-module module-one"></span>
+              <span class="system-module module-two"></span>
+              <span class="system-module module-three"></span>
+              <span class="system-line line-bottom"></span>
+              <span class="system-node node-one"></span>
+              <span class="system-node node-two"></span>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong>35-56 kWh</strong>
+                <span data-i18n="metric.energy">Energía por pack</span>
+              </div>
+              <div>
+                <strong>333-666 V</strong>
+                <span data-i18n="metric.voltage">Tensiones nominales</span>
+              </div>
+              <div>
+                <strong>IP67</strong>
+                <span data-i18n="metric.protection">Envolvente industrial</span>
+              </div>
+              <div>
+                <strong>20 packs</strong>
+                <span data-i18n="metric.management">Gestión multipack</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-shell intro-band" aria-label="Resumen corporativo" data-label-en="Company overview">
+        <div>
+          <p class="eyebrow" data-i18n="intro.eyebrow">Propuesta base desarrollada</p>
+          <h2 data-i18n="intro.title">La misma logica industrial, con una web mas clara, mas técnica y mas comercial.</h2>
+        </div>
+        <p data-i18n="intro.text">Esta versión conserva el mapa de la web actual: aplicaciones, productos, empresa, proceso, documentación y contacto. La diferencia está en la jerarquia, la lectura rápida y la capacidad de convertir una visita técnica en una solicitud cualificada.</p>
+      </section>
+
+      <section id="productos" class="section-shell section-block">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow" data-i18n="products.eyebrow">Productos</p>
+            <h2 data-i18n="products.title">Packs y sistemas para integración profesional.</h2>
+          </div>
+          <p data-i18n="products.text">Las familias se presentan con datos clave, compatibilidad de aplicación y CTA técnico. La información está ordenada para quien compara arquitectura, dimensiones, energía, tensión y soporte.</p>
+        </div>
+
+        <div class="product-carousel-block">
+          <div class="carousel-copy">
+            <p class="eyebrow" data-i18n="carousel.eyebrow">Vista rápida</p>
+            <h3 data-i18n="carousel.title">Una cinta visual para reconocer la familia antes de leer la ficha.</h3>
+          </div>
+          <div class="product-carousel" aria-label="Carrusel visual de productos" data-label-en="Product gallery">
+            <article class="carousel-slide is-active" data-product="nmc" tabindex="0">
+              <span class="carousel-image carousel-nmc" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="carousel-reveal">
+                <strong>Series NMC</strong>
+                <span data-i18n="carousel.nmc">Alta densidad y formato slim.</span>
+              </div>
+            </article>
+            <article class="carousel-slide" data-product="lfp" tabindex="0">
+              <span class="carousel-image carousel-lfp" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="carousel-reveal">
+                <strong>Series LFP</strong>
+                <span data-i18n="carousel.lfp">Vida útil, seguridad y escalado.</span>
+              </div>
+            </article>
+            <article class="carousel-slide" data-product="bms" tabindex="0">
+              <span class="carousel-image carousel-bms" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="carousel-reveal">
+                <strong>Supermaster BMS</strong>
+                <span data-i18n="carousel.bms">Control multipack centralizado.</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="product-layout">
+          <div class="product-tabs" role="tablist" aria-label="Familias de producto" data-label-en="Product families">
+            <button class="product-tab is-active" type="button" role="tab" aria-selected="true" data-product="nmc">
+              <span>01</span>
+              <strong>Series NMC</strong>
+              <small data-i18n="products.nmcShort">Alta densidad y formato slim</small>
+            </button>
+            <button class="product-tab" type="button" role="tab" aria-selected="false" data-product="lfp">
+              <span>02</span>
+              <strong>Series LFP</strong>
+              <small data-i18n="products.lfpShort">Seguridad, vida útil y escalado</small>
+            </button>
+            <button class="product-tab" type="button" role="tab" aria-selected="false" data-product="bms">
+              <span>03</span>
+              <strong>Supermaster BMS</strong>
+              <small data-i18n="products.bmsShort">Control central multipack</small>
+            </button>
+          </div>
+
+          <article class="product-detail" aria-live="polite">
+            <div class="product-figure" aria-hidden="true">
+              <div class="product-machine product-machine-nmc" data-product-visual>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="tag" data-product-detail="tag">Series NMC</p>
+              <h3 data-product-detail="title">Pack compacto de alta densidad energetica</h3>
+              <p data-product-detail="summary">Baterías fabricadas en serie con espesor compacto, montaje versatil e integración horizontal o vertical para aplicaciones exigentes.</p>
+              <div class="spec-grid" data-product-detail="specs"></div>
+              <div class="compatibility-row" data-product-detail="apps"></div>
+              <div class="detail-actions">
+
+                <a class="button secondary" href="#documentacion" data-i18n="products.docs">Ver documentación</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="aplicaciones" class="section-block applications-section">
+        <div class="section-shell">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow" data-i18n="apps.eyebrow">Casos de uso</p>
+              <h2 data-i18n="apps.title">Aplicaciones de movilidad eléctrica donde la integración importa.</h2>
+            </div>
+            <p data-i18n="apps.text">La navegación por aplicación reproduce la logica actual, pero con tarjetas mas escaneables, mensajes mas consistentes y CTA orientado a validación técnica.</p>
+          </div>
+
+          <div class="application-grid">
+            <article class="application-card">
+              <span class="app-icon">BUS</span>
+              <h3 data-i18n="apps.busTitle">Autobuses eléctricos e hidrógeno</h3>
+              <p data-i18n="apps.busText">Solución multi-rack compatible con estandares del mercado para vehículos urbanos e interurbanos.</p>
+
+            </article>
+            <article class="application-card">
+              <span class="app-icon">SEA</span>
+              <h3 data-i18n="apps.seaTitle">Marino eléctrico e híbrido</h3>
+              <p data-i18n="apps.seaText">Arquitecturas paralelizadas para unidades de potencia eléctricas e hibridas en entornos exigentes.</p>
+
+            </article>
+            <article class="application-card">
+              <span class="app-icon">AGR</span>
+              <h3 data-i18n="apps.agrTitle">Agrícola</h3>
+              <p data-i18n="apps.agrText">Sistemas para demandas de energía y potencia sobre el terreno, con foco en robustez e integración.</p>
+
+            </article>
+            <article class="application-card">
+              <span class="app-icon">VCL</span>
+              <h3 data-i18n="apps.vclTitle">Vehículos comerciales ligeros</h3>
+              <p data-i18n="apps.vclText">Pack compatible con integración en automocion, series cortas y medias y necesidades de industrializacion.</p>
+
+            </article>
+            <article class="application-card">
+              <span class="app-icon">CHG</span>
+              <h3 data-i18n="apps.chargeTitle">Estaciones de carga moviles</h3>
+              <p data-i18n="apps.chargeText">Baterías para estaciones semiestacionarias, eventos temporales y soporte energetico local.</p>
+
+            </article>
+            <article class="application-card">
+              <span class="app-icon">RAIL</span>
+              <h3 data-i18n="apps.railTitle">Ferrocarril</h3>
+              <p data-i18n="apps.railText">Solución multipack para grandes necesidades energeticas en operaciones eléctricas ferroviarias.</p>
+
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="empresa" class="section-shell section-block company-section">
+        <div class="company-copy">
+          <p class="eyebrow" data-i18n="company.eyebrow">Empresa</p>
+          <h2 data-i18n="company.title">Capacidades centradas en OEMs con aplicaciones exigentes.</h2>
+          <p data-i18n="company.text">La web debe explicar mejor para quien es la solución: fabricantes que no quieren adaptar su vehículo a una batería cerrada, equipos que necesitan agilidad, compatibilidad de mercado, soporte técnico y producción de series cortas o medias.</p>
+        </div>
+
+        <div class="capability-grid">
+          <article>
+            <span>01</span>
+            <h3 data-i18n="company.capOneTitle">Flexibilidad de integración</h3>
+            <p data-i18n="company.capOneText">Montaje vertical u horizontal, datos CAD y validación temprana de envolvente.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3 data-i18n="company.capTwoTitle">Soporte técnico cercano</h3>
+            <p data-i18n="company.capTwoText">Acompanamiento en diseño, comunicación, instalación inicial y puesta en marcha.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3 data-i18n="company.capThreeTitle">Series cortas y medias</h3>
+            <p data-i18n="company.capThreeText">Orientación a proyectos que necesitan industrializacion sin perder capacidad de adaptacion.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3 data-i18n="company.capFourTitle">Arquitectura multipack</h3>
+            <p data-i18n="company.capFourText">Escalado modular de energía y control coordinado de comunicación, seguridad y rendimiento.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="proceso" class="section-block process-section">
+        <div class="section-shell">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow" data-i18n="process.eyebrow">Cómo trabajamos</p>
+              <h2 data-i18n="process.title">Tres momentos claros desde el presupuesto hasta la primera instalación.</h2>
+            </div>
+            <p data-i18n="process.text">La versión desarrollada convierte el proceso actual en una lectura ordenada: antes de la oferta, tras el pedido y durante la puesta en marcha.</p>
+          </div>
+
+          <div class="process-timeline">
+            <article>
+              <span>01</span>
+              <h3 data-i18n="process.oneTitle">Presupuesto y viabilidad</h3>
+              <ul>
+                <li data-i18n="process.oneA">Validación mecánica con datos CAD de envolvente.</li>
+                <li data-i18n="process.oneB">Revisión de comunicación con vehículo o aplicación.</li>
+                <li data-i18n="process.oneC">Simulación de prestaciones según perfil de uso.</li>
+                <li data-i18n="process.oneD">Definicion del grado de personalizacion viable.</li>
+              </ul>
+            </article>
+            <article>
+              <span>02</span>
+              <h3 data-i18n="process.twoTitle">Pedido e integración detallada</h3>
+              <ul>
+                <li data-i18n="process.twoA">Entrega de manual y documentación técnica pertinente.</li>
+                <li data-i18n="process.twoB">Definicion mecánica, eléctrica, térmica y de comunicaciones.</li>
+                <li data-i18n="process.twoC">Alineacion de datos macro acordados en presupuesto.</li>
+              </ul>
+            </article>
+            <article>
+              <span>03</span>
+              <h3 data-i18n="process.threeTitle">Puesta en marcha</h3>
+              <ul>
+                <li data-i18n="process.threeA">Recepción: integridad mecánica, eléctrica y comunicaciones.</li>
+                <li data-i18n="process.threeB">Capacitacion en uso del producto.</li>
+                <li data-i18n="process.threeC">Soporte in situ para la integración inicial.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="documentacion" class="section-shell section-block docs-section">
+        <div class="docs-copy">
+          <p class="eyebrow" data-i18n="docs.eyebrow">Documentación técnica</p>
+          <h2 data-i18n="docs.title">Información técnica estructurada para decidir el siguiente paso.</h2>
+          <p data-i18n="docs.text">Ficha de producto, dimensiones, energía, tensión, comunicación, requisitos de integración y rango operativo deben aparecer vinculados a una consulta clara, no dispersos en bloques repetidos.</p>
+        </div>
+        <div class="docs-panel">
+          <article>
+            <span>CAD</span>
+            <strong data-i18n="docs.cardOne">Datos de envolvente</strong>
+          </article>
+          <article>
+            <span>CAN</span>
+            <strong data-i18n="docs.cardTwo">Comunicación y control</strong>
+          </article>
+          <article>
+            <span>HV</span>
+            <strong data-i18n="docs.cardThree">Arquitectura de tensión</strong>
+          </article>
+          <article>
+            <span>OPS</span>
+            <strong data-i18n="docs.cardFour">Manual y puesta en marcha</strong>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="process-widget">
+      <button class="process-trigger" type="button" aria-expanded="false" aria-controls="proceso-guia" aria-label="Abrir proceso guiado" data-i18n-aria-label="processGuide.open">
+        <span class="process-arrow" aria-hidden="true"></span>
+        <span data-i18n="processGuide.eyebrow">PROCESO GUIADO</span>
+      </button>
+      <aside id="proceso-guia" class="process-panel" aria-label="Proceso guiado de navegación" data-label-en="Guided navigation" aria-hidden="true" tabindex="-1">
+        <div class="process-panel-head">
+          <div>
+            <p class="eyebrow" data-i18n="processGuide.eyebrow">Proceso guiado</p>
+            <h2 data-i18n="processGuide.title">Cómo recorrer la versión base desarrollada.</h2>
+          </div>
+          <button class="process-close" type="button" aria-label="Cerrar proceso guiado" data-i18n-aria-label="processGuide.close">&times;</button>
+        </div>
+        <ol class="process-steps">
+          <li>
+            <span>01</span>
+            <div>
+              <h3 data-i18n="processGuide.oneTitle">Mapa orbital como entrada principal</h3>
+              <p data-i18n="processGuide.oneText">La primera pantalla organiza productos, aplicaciones, empresa, proceso y documentación en una órbita. Sirve para que el cliente reconozca la estructura de la web actual, pero con una navegación mas visual y directa.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3 data-i18n="processGuide.twoTitle">Productos con lectura técnica progresiva</h3>
+              <p data-i18n="processGuide.twoText">La cinta visual ayuda a identificar familias NMC, LFP y BMS sin saturar. Después, las fichas comparan energía, tensión, arquitectura y aplicaciones compatibles para llevar la visita hacia una consulta cualificada.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3 data-i18n="processGuide.threeTitle">Aplicaciones y empresa con foco OEM</h3>
+              <p data-i18n="processGuide.threeText">Las secciones de aplicaciones y capacidades explican para quien encaja la solución: fabricantes con requisitos mecanicos, eléctricos, termicos, de comunicación y series cortas o medias.</p>
+            </div>
+          </li>
+          <li>
+            <span>04</span>
+            <div>
+              <h3 data-i18n="processGuide.fourTitle">Proceso, documentación y contacto conectados</h3>
+              <p data-i18n="processGuide.fourText">El recorrido termina en un formulario validado que recoge aplicación, producto, fase, volumen y necesidad técnica. La documentación aparece como apoyo a la decisión, no como información suelta.</p>
+            </div>
+          </li>
+        </ol>
+      </aside>
+    </div>
+
+    <button class="scroll-top" type="button" aria-label="Volver al inicio" data-label-en="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 5l-7 7h4v7h6v-7h4l-7-7z"></path>
+      </svg>
+    </button>
+
+    <script src="interfaz.js?v=20261218-1"></script>
+  </body>
+</html>

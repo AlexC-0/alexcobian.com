@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="color-scheme" content="light">
+    <title>HV Systems | Sistemas de baterías de alto voltaje</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="interfaz.css?v=20261218-1">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="HV Systems inicio" data-label-en="HV Systems home">
+        <span class="brand-mark">HV</span>
+        <span>
+          <strong>HV Systems</strong>
+          <small>High Voltage Systems</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú" data-i18n-aria-label="nav.openMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal" data-label-en="Main navigation">
+        <a href="#soluciones" data-i18n="nav.solutions">Soluciones</a>
+        <a href="#productos" data-i18n="nav.products">Productos</a>
+        <a href="#proceso" data-i18n="nav.process">Proceso</a>
+        <a href="#documentacion" data-i18n="nav.docs">Documentación</a>
+
+        <div class="language-widget">
+          <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu" aria-label="Seleccionar idioma" data-i18n-aria-label="lang.select">
+            <span class="planet-icon" aria-hidden="true"></span>
+            <span class="current-lang">ES</span>
+          </button>
+          <div id="language-menu" class="language-menu" role="menu">
+            <button type="button" data-lang="es" role="menuitem" data-i18n="lang.es">ES Español</button>
+            <button type="button" data-lang="en" role="menuitem" data-i18n="lang.en">EN English</button>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Baterías de alto voltaje para movilidad eléctrica exigente</p>
+          <h1 data-i18n="hero.title">Sistemas HV claros para integrar sin rodeos.</h1>
+          <p class="hero-text" data-i18n="hero.text">Packs modulares, control multipack y soporte técnico para aplicaciones industriales de movilidad eléctrica.</p>
+          <div class="hero-actions">
+
+            <a class="button primary" href="#guia" data-i18n="hero.primary">Orientar mi proyecto</a>
+            <a class="button secondary" href="#productos" data-i18n="hero.secondary">Explorar productos</a>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Resumen técnico" data-label-en="Technical summary">
+          <div class="battery-visual">
+            <div class="rail rail-top"></div>
+            <div class="module module-a"></div>
+            <div class="module module-b"></div>
+            <div class="module module-c"></div>
+            <div class="rail rail-bottom"></div>
+          </div>
+          <div class="metric-grid">
+            <div>
+              <strong>35-56 kWh</strong>
+              <span data-i18n="metric.energy">Energía por pack</span>
+            </div>
+            <div>
+              <strong>333-670 V</strong>
+              <span data-i18n="metric.arch">Arquitecturas nominales</span>
+            </div>
+            <div>
+              <strong>IP67</strong>
+              <span data-i18n="metric.protection">Protección industrial</span>
+            </div>
+            <div>
+              <strong>20 packs</strong>
+              <span data-i18n="metric.multipack">Gestión multipack</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="guia" class="project-guide section-shell" aria-labelledby="guide-title">
+        <div>
+          <p class="eyebrow" data-i18n="guide.eyebrow">Ruta guiada</p>
+          <h2 id="guide-title" data-i18n="guide.title">Tres decisiones para llegar al siguiente paso.</h2>
+          <p data-i18n="guide.text">Elige aplicación, fase e interés. La web prepara la consulta y evita pasos innecesarios.</p>
+        </div>
+        <div class="guide-panel" aria-label="Orientador de consulta" data-label-en="Enquiry guide">
+          <label for="guide-application">
+            <span data-i18n="form.application">Aplicación principal</span>
+            <select id="guide-application" name="guideApplication">
+              <option value="" data-i18n="form.option">Selecciona</option>
+              <option value="bus" data-i18n="option.bus">Autobuses</option>
+              <option value="sea" data-i18n="option.sea">Marino</option>
+              <option value="agr" data-i18n="option.agr">Agrícola</option>
+              <option value="vcl" data-i18n="option.vcl">Vehículos comerciales ligeros</option>
+              <option value="charge" data-i18n="option.charge">Estaciones de carga moviles</option>
+              <option value="rail" data-i18n="option.rail">Ferrocarril</option>
+              <option value="unknown" data-i18n="option.unknown">No lo tengo cerrado</option>
+            </select>
+          </label>
+          <label for="guide-stage">
+            <span data-i18n="form.stage">Fase del proyecto</span>
+            <select id="guide-stage" name="guideStage">
+              <option value="" data-i18n="form.stageOption">Selecciona fase</option>
+              <option value="explore" data-i18n="option.explore">Exploracion inicial</option>
+              <option value="design" data-i18n="option.design">Diseño de vehículo</option>
+              <option value="validation" data-i18n="option.validation">Validación técnica</option>
+              <option value="purchase" data-i18n="option.purchase">Compra o industrializacion</option>
+            </select>
+          </label>
+          <label for="guide-interest">
+            <span data-i18n="form.interest">Interés principal</span>
+            <select id="guide-interest" name="guideInterest">
+              <option value="" data-i18n="form.option">Selecciona</option>
+              <option value="nmc" data-i18n="option.nmc">Series NMC</option>
+              <option value="lfp" data-i18n="option.lfp">Series LFP</option>
+              <option value="bms" data-i18n="option.bms">Supermaster BMS</option>
+              <option value="compare" data-i18n="option.compare">Comparar soluciones</option>
+              <option value="docs" data-i18n="option.docs">Documentación técnica</option>
+            </select>
+          </label>
+          <button class="button primary" type="button" data-guide-submit data-i18n="guide.cta">Explorar selección</button>
+          <p class="guide-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="soluciones" class="section-shell section-block">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="apps.eyebrow">Aplicaciones</p>
+          <h2 data-i18n="apps.title">Una entrada clara para cada tipo de proyecto.</h2>
+          <p data-i18n="apps.text">Primero se elige el entorno de uso. Después se orienta la solución y la consulta.</p>
+        </div>
+
+        <div class="application-grid">
+          <article class="application-card">
+            <span class="icon">BUS</span>
+            <h3 data-i18n="apps.busTitle">Autobuses eléctricos e hidrógeno</h3>
+            <p data-i18n="apps.busText">Multi-rack para urbano e interurbano.</p>
+          </article>
+          <article class="application-card">
+            <span class="icon">SEA</span>
+            <h3 data-i18n="apps.seaTitle">Marino eléctrico e híbrido</h3>
+            <p data-i18n="apps.seaText">Packs en paralelo para ferries y trabajo marino.</p>
+          </article>
+          <article class="application-card">
+            <span class="icon">AGR</span>
+            <h3 data-i18n="apps.agrTitle">Agrícola e industrial móvil</h3>
+            <p data-i18n="apps.agrText">Energía robusta para maquinaria móvil.</p>
+          </article>
+          <article class="application-card">
+            <span class="icon">VCL</span>
+            <h3 data-i18n="apps.vclTitle">Vehículos comerciales ligeros</h3>
+            <p data-i18n="apps.vclText">Formato para integración y series cortas.</p>
+          </article>
+          <article class="application-card">
+            <span class="icon">CHG</span>
+            <h3 data-i18n="apps.chargeTitle">Estaciones de carga moviles</h3>
+            <p data-i18n="apps.chargeText">Apoyo energetico temporal o semiestacionario.</p>
+          </article>
+          <article class="application-card">
+            <span class="icon">RAIL</span>
+            <h3 data-i18n="apps.railTitle">Ferrocarril</h3>
+            <p data-i18n="apps.railText">Multipack para alta demanda energetica.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="productos" class="section-shell section-block product-section">
+        <div class="section-heading narrow">
+          <p class="eyebrow" data-i18n="products.eyebrow">Productos</p>
+          <h2 data-i18n="products.title">Primero se mira, después se profundiza.</h2>
+          <p data-i18n="products.text">La ficha aparece solo cuando el usuario la solicita. Antes, manda la imagen y la decisión rápida.</p>
+        </div>
+
+        <div class="product-showcase">
+          <div class="carousel-toolbar">
+            <button class="carousel-btn" type="button" data-carousel="prev" aria-label="Producto anterior" data-label-en="Previous product">&lt;</button>
+            <button class="carousel-btn" type="button" data-carousel="next" aria-label="Producto siguiente" data-label-en="Next product">&gt;</button>
+          </div>
+
+          <div class="product-carousel" aria-label="Carrusel de productos" data-label-en="Product list">
+            <article class="product-slide is-active" data-product="nmc" tabindex="0">
+              <div class="product-visual product-visual-nmc" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="product-overlay">
+                <p class="tag">Series NMC</p>
+                <h3 data-i18n="products.nmcTitle">Pack compacto de alta densidad</h3>
+                <div class="overlay-actions">
+                  <button type="button" data-action="summary" data-product="nmc" data-i18n="products.more">Mostrar mas</button>
+
+                </div>
+              </div>
+            </article>
+
+            <article class="product-slide" data-product="lfp" tabindex="0">
+              <div class="product-visual product-visual-lfp" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="product-overlay">
+                <p class="tag">Series LFP</p>
+                <h3 data-i18n="products.lfpTitle">Seguridad, vida útil y robustez</h3>
+                <div class="overlay-actions">
+                  <button type="button" data-action="summary" data-product="lfp" data-i18n="products.more">Mostrar mas</button>
+
+                </div>
+              </div>
+            </article>
+
+            <article class="product-slide" data-product="bms" tabindex="0">
+              <div class="product-visual product-visual-bms" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="product-overlay">
+                <p class="tag">Supermaster BMS</p>
+                <h3 data-i18n="products.bmsTitle">Control multipack centralizado</h3>
+                <div class="overlay-actions">
+                  <button type="button" data-action="summary" data-product="bms" data-i18n="products.more">Mostrar mas</button>
+
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-drawer" hidden aria-live="polite">
+            <div>
+              <p class="tag" data-product-detail="tag">Producto destacado</p>
+              <h3 data-product-detail="title">Selecciona un producto</h3>
+              <p data-product-detail="text">Pulsa mostrar mas para desplegar la información técnica principal.</p>
+            </div>
+            <ul data-product-detail="list"></ul>
+            <div class="drawer-actions">
+              <span class="price-chip" data-product-detail="price">Precio bajo proyecto</span>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell section-block">
+        <div id="documentacion" class="docs-request">
+          <p class="eyebrow" data-i18n="docs.eyebrow">Documentación técnica</p>
+          <h2 data-i18n="docs.title">Datos técnicos cuando ya hay contexto.</h2>
+          <p data-i18n="docs.text">La documentación se solicita con una consulta breve para responder con información útil.</p>
+
+        </div>
+      </section>
+    </main>
+
+    <div class="process-widget">
+      <button class="process-trigger" type="button" aria-expanded="false" aria-controls="proceso" aria-label="Abrir proceso guiado" data-i18n-aria-label="process.open">
+        <span class="process-arrow" aria-hidden="true"></span>
+        <span data-i18n="process.eyebrow">PROCESO GUIADO</span>
+      </button>
+      <aside id="proceso" class="process-panel" aria-label="Proceso guiado detallado" data-label-en="Detailed process guide" aria-hidden="true" tabindex="-1">
+        <div class="process-panel-head">
+          <div>
+            <p class="eyebrow" data-i18n="process.eyebrow">Proceso guiado</p>
+            <h2 data-i18n="process.title">Cómo navegar esta versión y llegar a una consulta útil.</h2>
+          </div>
+          <button class="process-close" type="button" aria-label="Cerrar proceso guiado" data-i18n-aria-label="process.close">&times;</button>
+        </div>
+        <ol class="process-steps">
+          <li>
+            <span>01</span>
+            <div>
+              <h3 data-i18n="process.oneTitle">Entrada rápida al proyecto</h3>
+              <p data-i18n="process.oneText">La ruta guiada permite elegir aplicación, fase e interés sin leer toda la web. Esos datos pasan al formulario para que el usuario no repita información y llegue antes a una consulta técnica concreta.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3 data-i18n="process.twoTitle">Exploracion por aplicaciones</h3>
+              <p data-i18n="process.twoText">La seccion de aplicaciones ordena los casos principales: bus, marino, agrícola, vehículo comercial, carga móvil y ferrocarril. Sirve para que un visitante no técnico identifique su entorno de uso en pocos segundos.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3 data-i18n="process.threeTitle">Productos sin saturar</h3>
+              <p data-i18n="process.threeText">El carrusel muestra primero imagenes y solo despliega especificaciones cuando el usuario lo pide. Asi se evita convertir la versión intuitiva en una ficha técnica pesada y se mantiene la navegación limpia.</p>
+            </div>
+          </li>
+          <li>
+            <span>04</span>
+            <div>
+              <h3 data-i18n="process.fourTitle">Consulta y documentación</h3>
+              <p data-i18n="process.fourText">La consulta técnica recoge datos mínimos pero validos: contacto, empresa, aplicación, fase, interés y necesidad. Después se solicita documentación con contexto, para que la respuesta comercial y técnica sea mas precisa.</p>
+            </div>
+          </li>
+        </ol>
+      </aside>
+    </div>
+
+    <button class="scroll-top" type="button" aria-label="Volver al inicio" data-i18n-aria-label="nav.top">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 5l-7 7h4v7h6v-7h4l-7-7z"></path>
+      </svg>
+    </button>
+
+    <script src="interfaz.js?v=20261218-1"></script>
+  </body>
+</html>

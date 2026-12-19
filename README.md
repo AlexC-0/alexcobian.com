@@ -1,23 +1,24 @@
 # Portfolio de Alex Cobián Benito
 
 Portfolio estático en español e inglés, orientado a desarrollo Salesforce y
-Fullstack / Backend. Dominio: <https://alexcobian.com/>.
+Fullstack / Backend. El dominio es <https://alexcobian.com/>.
 
 ## Estructura y funcionamiento
 
-- `index.html`: contenido español, proyectos, enlaces, descargas y metadatos iniciales.
-- `app.js`: traducciones inglesas, selector de idioma, metadatos dinámicos,
-  fotografía, navegación y desplazamiento al inicio.
-- `styles.css`: identidad visual, contraste, foco y diseño adaptable.
-- `assets/`: fotografías y documentos descargables.
-- `CNAME`: dominio personalizado, conservado sin cambios.
+- `index.html` contiene la presentación, las 19 fichas en español, los enlaces, las descargas y los metadatos iniciales.
+- `app.js` controla el idioma, los metadatos dinámicos, la fotografía, la navegación y la vuelta al inicio.
+- `casos.js` abre los recorridos y ejemplos en un diálogo nativo y gestiona sus traducciones y su estado en memoria.
+- `styles.css` contiene el diseño adaptable. Los estilos añadidos se limitan a `#proyectos` y `#case-view`.
+- `assets/` contiene fotografías y documentos. `assets/casos/` reúne 12 recortes WebP de interfaces reales.
+- `vistas/` contiene las tres interfaces industriales adaptadas para consulta sin servidor de aplicaciones.
+- `CNAME` conserva el dominio personalizado.
 
 No hay compilación, framework ni dependencias de ejecución instalables. Las
-fuentes Sora y Manrope se solicitan a Google Fonts; hay una alternativa sans-serif.
+fuentes Sora y Manrope se solicitan a Google Fonts y hay una alternativa sans-serif.
 La política CSP mantiene scripts del mismo origen y las fuentes externas existentes.
 
-La presentación conserva el orden: introducción, competencias, stack, presencia
-profesional y proyectos. La paleta procede de `053c266`: fondo `#cdb188` / `#e2cda8`,
+La presentación mantiene la introducción, competencias, stack, presencia
+profesional y proyectos, en ese orden. La paleta de `053c266` utiliza fondo `#cdb188` / `#e2cda8`,
 texto `#fff8ef` / `#f5e7d2`, paneles `rgba(98, 69, 45, 0.68)` y acentos
 `#f0b46c` / `#8bb48b`. Se conservan también sus degradados, bordes y sombras.
 Los componentes nuevos reutilizan estos colores. Los accesos a perfiles y a ambos
@@ -26,7 +27,7 @@ CV están disponibles tanto en la presentación como en presencia profesional.
 El documento y la raíz CSS declaran `color-scheme: only light`, conforme a la
 [indicación de Chrome para evitar la transformación automática de colores](https://developer.chrome.com/blog/auto-dark-theme#how_to_opt-out_of_auto_dark_theme).
 No hay un tema oscuro alternativo. Los ajustes forzados y extensiones del navegador
-pueden alterar el aspecto; la emulación forzada mediante CDP sigue transformando
+pueden alterar el aspecto. La emulación forzada mediante CDP sigue transformando
 los colores en el navegador de prueba incluso con esa declaración.
 
 Las competencias Salesforce se complementan con frontend, backend, bases de datos,
@@ -41,37 +42,68 @@ Las claves repetidas deben tener el mismo contenido español.
 
 El selector conserva `portfolio-language` en almacenamiento local cuando está
 disponible. Sin preferencia guardada, usa inglés para navegadores configurados en
-inglés y español para el resto. Traduce título, descripción y metadatos sociales;
-el canonical permanece en el dominio principal. Los robots sin ejecución de
+inglés y español para el resto. Traduce título, descripción y metadatos sociales.
+El canonical permanece en el dominio principal. Los robots sin ejecución de
 JavaScript reciben los metadatos españoles. No existen datos estructurados.
 
 ## Proyectos y fuentes
 
-Las tarjetas presentan finalidad, capacidades, tecnologías, disponibilidad y
-enlaces. Los detalles desplegables conservan los límites de cada implementación.
-Los resultados de pruebas citados son evidencias documentadas en sus repositorios;
-no son ejecuciones realizadas desde este portfolio.
+Los cuatro destacados son sincronización de clientes, presupuestos, incidencias y
+compras. A continuación hay tres grupos de cinco fichas cada uno para Salesforce,
+Fullstack / Backend y trabajos web anteriores. Cada trabajo aparece una sola vez.
+El primer plano de cada ficha presenta el problema y el resultado. Los detalles
+reúnen tecnologías, disponibilidad y límites.
 
-Fuentes consultadas el 19 de noviembre de 2026, junto con los README correspondientes:
+La selección de un enlace directo, por ejemplo `#inventario` o `#tarifas`, abre
+su grupo. Sin JavaScript quedan abiertos los grupos y siguen disponibles las
+descripciones, los detalles, el código, las fuentes y los CV en español.
 
-| Proyecto | Referencia técnica |
-| --- | --- |
-| Posventa y garantías | [Aceptación](https://github.com/AlexC-0/posventa-garantias-salesforce/blob/main/docs/ACEPTACION-V1.md) |
-| Consulta de tarifas | [Ficha técnica](https://github.com/AlexC-0/consulta-tarifas-salesforce/blob/main/docs/FICHA-V1.md) y [aceptación](https://github.com/AlexC-0/consulta-tarifas-salesforce/blob/main/docs/ACEPTACION-V1.md) |
-| Importación CSV | [Evidencias](https://github.com/AlexC-0/importacion-validacion-datos/blob/main/docs/EVIDENCIAS_V1.md) |
-| Solicitudes y aprobaciones | [Aceptación](https://github.com/AlexC-0/gestion-solicitudes-aprobaciones/blob/main/docs/ACEPTACION-V1.md) |
-| Eventos de pedidos | [Entrega y garantías](https://github.com/AlexC-0/entrega-fiable-eventos-pedidos/blob/main/docs/ENTREGA.md) |
-| GR-Inn | [Aplicación académica](https://github.com/AlexC-0/ProyectoTFGAno2GradoSuperiorDAW/blob/main/eco_woods/index.php) y estructura del repositorio |
+### Formas de explorar los proyectos
 
-Se conservan PKXpertise y las tres propuestas del mismo cliente de baterías
-industriales. Cada propuesta tiene su tarjeta, descripción y enlace visibles,
-sin atribuirle publicación. GR-Inn
-mantiene el enlace de repositorio identificado en el CV y contrastado con el código.
-No se ofrece acceso privado a organizaciones Salesforce ni demos simuladas.
+- **Visitar aplicación** abre [PKXpertise](https://pkxpertise.com/) y su ficha conserva el [código](https://github.com/AlexC-0/PKXpertise).
+- **Explorar interfaz** abre una copia local de la [web intuitiva](https://github.com/AlexC-0/ProyectoCliente1-Version1-Intuitiva), la [web base desarrollada](https://github.com/AlexC-0/ProyectoCliente1-Version2-WebBaseDesarrollada) o la [web reimaginada](https://github.com/AlexC-0/ProyectoCliente1-Version3-WebReimaginacion) del mismo cliente industrial. Se mantienen la guía y el catálogo, la navegación orbital y las páginas de sistemas, aplicaciones, método y documentación. Cada vista se aísla en un `iframe` con `sandbox="allow-scripts"`. Se excluyen los formularios, el correo, PHP y el almacenamiento. La CSP de cada vista impide conexiones de datos y envíos.
+- **Ver funcionamiento** presenta capturas ampliables de validaciones. Se recortaron y, cuando fue necesario, se ocultaron identificadores en las copias. Clientes compara dos fallos diferentes. Compras utiliza varias pruebas, incluida una recepción adicional que obliga a revisar una decisión. Las explicaciones están traducidas y las capturas conservan su idioma.
+- **Probar ejemplo** permite cambiar datos ficticios o tomar decisiones y observar una regla acotada en el navegador. Los cálculos y las transiciones son locales. No se conectan a Salesforce, APIs o bases de datos.
+- **Ver caso práctico** explica una secuencia documentada de decisiones y resultados. [GR-Inn](https://github.com/AlexC-0/ProyectoTFGAno2GradoSuperiorDAW/blob/main/eco_woods/index.php) conserva su ficha académica y el acceso al código PHP/MySQL.
+
+Se puede retroceder y reiniciar los ejemplos y recorridos. El cambio de idioma
+mantiene el paso. Cerrar o pulsar Escape devuelve el foco al control de apertura.
+Los controles se crean solo cuando el navegador admite el diálogo. Para actualizar
+una demostración, conservar su identificador de ficha y las dos traducciones en
+`casos.js`. Al cambiar scripts o estilos hay que actualizar sus versiones de caché.
+
+### Implementación y reglas de referencia
+
+Se contrastaron los README, las implementaciones y las evidencias de las ramas
+principales el 18 de diciembre de 2026. Las pruebas citadas de cada aplicación
+proceden del repositorio correspondiente.
+
+| Código | Modalidad | Caso y referencia |
+| --- | --- | --- |
+| [Sincronización de clientes](https://github.com/AlexC-0/sincronizacion-clientes) | Recorrido visual | [Consultar el recibo o recuperar el envío](https://github.com/AlexC-0/sincronizacion-clientes/blob/main/docs/DEMO-V1.md) · [Pantallas](https://github.com/AlexC-0/sincronizacion-clientes/blob/main/docs/evidencias/VALIDACION-DE-PANTALLAS.md) |
+| [Oportunidades y presupuestos](https://github.com/AlexC-0/oportunidades-presupuestos-salesforce) | Ejemplo interactivo | [Aprobar, aceptar y aplicar un descuento](https://github.com/AlexC-0/oportunidades-presupuestos-salesforce/blob/main/docs/DEMO.md) |
+| [Incidencias y plazos de atención](https://github.com/AlexC-0/gestion-incidencias-sla-salesforce) | Ejemplo interactivo | [Excluir una pausa y detectar un vencimiento](https://github.com/AlexC-0/gestion-incidencias-sla-salesforce/blob/main/docs/FINAL_ACCEPTANCE.md) · [Vencimientos](https://github.com/AlexC-0/gestion-incidencias-sla-salesforce/blob/main/docs/DEADLINES.md) |
+| [Compras, recepciones y conciliación](https://github.com/AlexC-0/compras-recepciones-conciliacion) | Recorrido visual | [Justificar diferencias y comprobar el cierre](https://github.com/AlexC-0/compras-recepciones-conciliacion/blob/main/docs/DEMO.md) · [Evidencias](https://github.com/AlexC-0/compras-recepciones-conciliacion/blob/main/docs/EVIDENCE_SHEET.md) |
+| [Posventa y garantías](https://github.com/AlexC-0/posventa-garantias-salesforce) | Ejemplo interactivo | [Comparar los límites de la garantía](https://github.com/AlexC-0/posventa-garantias-salesforce/blob/main/docs/ACEPTACION-V1.md) · [Reglas](https://github.com/AlexC-0/posventa-garantias-salesforce/blob/main/docs/GARANTIA.md) |
+| [Tarifas de proveedor](https://github.com/AlexC-0/consulta-tarifas-salesforce) | Recorrido visual | [Consultar el histórico sin proveedor](https://github.com/AlexC-0/consulta-tarifas-salesforce/blob/main/docs/FICHA-V1.md) · [Aceptación](https://github.com/AlexC-0/consulta-tarifas-salesforce/blob/main/docs/ACEPTACION-V1.md) |
+| [Renovaciones de contratos](https://github.com/AlexC-0/seguimiento-renovaciones-salesforce) | Ejemplo interactivo | [Repetir el lote con la misma fecha](https://github.com/AlexC-0/seguimiento-renovaciones-salesforce/blob/main/docs/CIERRE-V1.md) |
+| [Registro de dedicación](https://github.com/AlexC-0/registro-dedicacion-salesforce) | Ejemplo interactivo | [Validar cuartos de hora y totales diarios](https://github.com/AlexC-0/registro-dedicacion-salesforce/blob/main/docs/ACEPTACION.md) |
+| [Distribución de leads](https://github.com/AlexC-0/distribucion-seguimiento-leads) | Caso guiado | [Reasignar sin perder las tareas anteriores](https://github.com/AlexC-0/distribucion-seguimiento-leads/blob/main/docs/PROJECT_EVIDENCE.md) |
+| [Inventario y reservas](https://github.com/AlexC-0/gestion-inventario-reservas) | Ejemplo interactivo | [Reservar, confirmar y cancelar](https://github.com/AlexC-0/gestion-inventario-reservas/blob/main/docs/ACCEPTANCE.md) · [Modelo](https://github.com/AlexC-0/gestion-inventario-reservas/blob/main/docs/TECHNICAL_PROFILE.md) |
+| [Documentos y versiones](https://github.com/AlexC-0/gestion-documental-versiones) | Caso guiado | [Consultar una revisión sin sobrescribir la vigente](https://github.com/AlexC-0/gestion-documental-versiones/blob/main/docs/ACCEPTANCE.md) |
+| [Importación CSV](https://github.com/AlexC-0/importacion-validacion-datos) | Ejemplo interactivo | [Rechazar referencias duplicadas](https://github.com/AlexC-0/importacion-validacion-datos/blob/main/docs/EVIDENCIAS_V1.md) · [Formato](https://github.com/AlexC-0/importacion-validacion-datos/blob/main/docs/CONTRATO_CSV.md) |
+| [Solicitudes y aprobaciones](https://github.com/AlexC-0/gestion-solicitudes-aprobaciones) | Ejemplo interactivo | [Aprobar, rechazar o cancelar](https://github.com/AlexC-0/gestion-solicitudes-aprobaciones/blob/main/docs/ACEPTACION-V1.md) · [Estados](https://github.com/AlexC-0/gestion-solicitudes-aprobaciones/blob/main/docs/SOLICITUDES.md) |
+| [Eventos de pedidos](https://github.com/AlexC-0/entrega-fiable-eventos-pedidos) | Caso guiado | [Reintentar tras perder el recibo](https://github.com/AlexC-0/entrega-fiable-eventos-pedidos/blob/main/docs/ENTREGA.md) |
+
+El ejemplo comercial distingue la aprobación interna de la confirmación que
+registra la aceptación y aplica las condiciones en una operación. La simulación
+de plazos usa minutos laborables consecutivos. La pausa de tres minutos y el
+cambio de las 20:45 a las 20:48 UTC proceden de una resolución puntual. La rama
+de vencimiento es una alternativa didáctica. Las facturas de compras son ficticias.
 
 ## CV descargables
 
-Los documentos proporcionados se copian íntegros, sin conversión ni cambios de
+Se conservan los documentos originales íntegros, sin conversión ni cambios de
 contenido o metadatos. Ambos están en español y se ofrecen desde los dos idiomas.
 
 | Archivo | Bytes | SHA-256 |
@@ -79,62 +111,67 @@ contenido o metadatos. Ambos están en español y se ofrecen desde los dos idiom
 | `assets/alex-cobian-cv-salesforce.pdf` | 75929 | `2a0f9145eb61aee2292623ef603ab3661969a22ad16199602973eb715f4cf856` |
 | `assets/alex-cobian-cv-salesforce.docx` | 39620 | `8555b393564fc2fcdc39e7b2215b3024e09f5c3a50c444da430e6abd5157b3bb` |
 
-Las descargas están en la sección Contacto y CV. No hay reglas de exclusión para
+Las descargas están en la presentación y en Presencia profesional. No hay reglas de exclusión para
 estos recursos. Al actualizar documentos, verificar autorización, apertura,
 igualdad de hashes con los originales y bytes descargados mediante HTTP.
 
 ## Revisión local
 
-Desde la raíz, con Python y Node disponibles:
+Desde la raíz, con Python, Git y Node.js disponibles, ejecutar en PowerShell
 
 ```powershell
 node --check app.js
+node --check casos.js
+Get-ChildItem -Recurse vistas -Filter '*.js' | ForEach-Object { node --check $_.FullName }
 git diff --check
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Abrir `http://127.0.0.1:8765/`. Detener el servidor con Ctrl+C al finalizar.
+Abrir [Proyectos](http://127.0.0.1:8765/#proyectos). Si el servidor se inició
+en la consola, se detiene con Ctrl+C. El sitio funciona sin compilación.
 
-Comprobaciones realizadas el 19 de noviembre de 2026:
+Comprobaciones locales del 18 y 19 de diciembre de 2026
 
-- Sintaxis JavaScript y diff sin errores.
-- Chromium: español e inglés a 320, 390, 768, 1024 y 1440 px, sin desbordamiento horizontal.
-- Inspección visual de escritorio y móvil, con foco y jerarquía de encabezados revisados.
-- Colores, fondos, bordes y sombras de los selectores originales contrastados con
-  `053c266`: 84 declaraciones coincidentes. Las nuevas reglas usan la misma paleta.
-- 120 claves de contenido y atributos con traducción inglesa disponible.
-- Diez tarjetas de proyectos: cinco Salesforce/Fullstack/Backend, PKXpertise,
-  tres propuestas para el mismo cliente y GR-Inn. Las descripciones anteriores
-  de PKXpertise y las tres propuestas se conservan completas en ambos idiomas.
-- Selector por teclado, Escape, cierre al perder foco y persistencia tras recargar.
-- Enlace de salto, anclas sin ocultar títulos, detalles desplegables y vuelta al inicio.
-- Contenido y descargas disponibles sin JavaScript.
-- GitHub y PKXpertise responden correctamente. LinkedIn devuelve 999 y Trailblazer
-  403 a las solicitudes automatizadas; esos bloqueos no acreditan enlaces rotos.
-- Recursos locales correctos; recorrido con acceso a fuentes externas sin errores
-  JavaScript ni solicitudes fallidas. Las restricciones de red del entorno de prueba
-  bloqueaban inicialmente Google Fonts; la comprobación con acceso confirmó su carga.
-- PDF leído con un parser; DOCX con ZIP/XML válido y abierto en Word en solo lectura,
-  sin guardar. Ambos descargados mediante HTTP y navegador, con SHA-256 idénticos
-  a sus originales, antes y después de las comprobaciones.
+- Sintaxis de los cinco scripts y revisión de espacios con Git.
+- Chromium en español e inglés a 320, 390, 768, 1024 y 1440 px, con los grupos
+  abiertos y sin desbordamiento horizontal de página. Inspección visual de las
+  fichas y los recorridos. Carga de Sora y Manrope y revisión de consola y recursos.
+- Diecinueve fichas y repositorios distintos, catorce enlaces documentales
+  contrastados con GitHub y 166 claves de contenido y atributos con equivalente
+  inglés. Las secciones anteriores a Proyectos conservan el contenido y el orden.
+- En la comparación con el dominio a 1440 px coincidieron los estilos medidos
+  en 199 elementos exteriores a Proyectos, la posición de inicio de la sección
+  y la política CSP.
+- Navegación interna, enlaces desde competencias, selector por teclado, persistencia
+  tras recargar, cambio de idioma durante los casos, Escape y devolución del foco.
+  Sin scripts se comprobaron las 19 fichas visibles y los cuatro accesos a los CV.
+- Doce capturas, avance, retroceso y reinicio. Comprobaciones de los límites de
+  garantía y vencimiento, cuartos de hora, estados de solicitudes, duplicados,
+  descuento con justificación, plazos y stock insuficiente. Se comprobó el
+  paso de diez unidades físicas a siete tras confirmar una reserva de tres.
+- Exploración de las tres vistas en Chromium, incluidos productos, filtros,
+  planificador y lista de documentación. No se observaron peticiones externas
+  generadas por los ejemplos ni envíos de datos desde las vistas.
+- PDF y Word descargados por los cuatro enlaces y mediante HTTP, con SHA-256
+  idénticos a los originales. PKXpertise, GitHub y Trailblazer respondieron.
+  LinkedIn devolvió 999 a la comprobación automática y queda sin verificar.
 
-La inspección no constituye una certificación completa de accesibilidad, una
-medición de rendimiento ni una ejecución de las suites de los proyectos enlazados.
+El control histórico de noviembre incluyó la lectura del PDF, la estructura
+ZIP/XML del Word, la apertura en solo lectura y la comparación de 84 declaraciones
+de la paleta con `053c266`. La revisión local del portfolio no certifica
+accesibilidad o rendimiento ni ejecuta las suites de las aplicaciones enlazadas.
 
 ## Publicación y mantenimiento
 
-El mecanismo remoto observado es GitHub Pages, mediante `pages build and deployment`
-sobre `main`, con dominio personalizado definido por `CNAME`. El repositorio no
-contiene un workflow de publicación propio. Tras una actualización remota, comprobar
-la nueva ejecución de Pages y su commit antes de verificar el dominio.
+GitHub Pages publica desde `main` mediante `pages build and deployment` con el
+dominio indicado en `CNAME`. El repositorio carece de un flujo de publicación
+propio. La versión pública consultada antes de esta ampliación mostraba diez
+fichas. Esta comprobación local no publica cambios.
 
-La versión `1f4bf66` se publicó y verificó en el dominio con ambos idiomas y los
-dos CV íntegros. La restauración posterior de la paleta original está comprobada
-localmente; su publicación y verificación pública quedan pendientes.
-En el dominio deben
-comprobarse ambos idiomas, recursos, enlaces y los hashes de los dos documentos
-recibidos; un HTTP 200 por sí solo no verifica el CV.
+Tras actualizar la rama remota, contrastar el commit con la ejecución de Pages.
+En el dominio, revisar ambos idiomas, las 19 fichas, los casos, las vistas,
+las rutas y los hashes de los dos documentos descargados.
 
-Documentar objetivos, configuración, funcionalidades, decisiones, comprobaciones
-y limitaciones. Excluir relatos de conversaciones, asignaciones personales, firmas
-automáticas y detalles internos de elaboración. Conservar los documentos originales.
+Documentar funcionalidades, decisiones, comprobaciones y limitaciones con
+redacción neutral. Conservar licencias, referencias técnicas, créditos
+legítimos y documentos originales.

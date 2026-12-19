@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>HV Systems | Industrial Energy</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="interfaz.css?v=20261218-1">
+  </head>
+  <body data-page="landing">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="HV Systems inicio" data-label-en="HV Systems home">
+        <span class="brand-sigil" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy">
+          <strong>HV Systems</strong>
+          <small data-i18n="brand.claim">Industrial Energy</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú" data-i18n-aria-label="nav.open">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal" data-label-en="Main navigation">
+        <a class="nav-chip" href="index.html" data-i18n="nav.landing">Landing</a>
+        <div class="map-widget">
+          <button class="map-button" type="button" aria-expanded="false" aria-controls="mini-map">
+            <span class="map-mark" aria-hidden="true"></span>
+            <span data-i18n="nav.map">Mapa orbital</span>
+          </button>
+          <div id="mini-map" class="mini-map" aria-label="Mapa orbital reducido" data-label-en="Compact orbital map">
+            <span class="mini-core"><strong>HV</strong><small data-i18n="orbit.core">Arquitectura</small></span>
+            <span class="mini-ring" aria-hidden="true"></span>
+            <a class="mini-node" href="sistemas.html" data-mini="systems"><span class="node-icon icon-stack" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.systems">Sistemas</strong><small data-i18n="orbit.systemsText">Packs y control.</small></a>
+            <a class="mini-node" href="aplicaciones.html" data-mini="apps"><span class="node-icon icon-grid" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.apps">Aplicaciones</strong><small data-i18n="orbit.appsText">Casos de uso.</small></a>
+            <a class="mini-node" href="metodo.html" data-mini="method"><span class="node-icon icon-flow" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.method">Metodo</strong><small data-i18n="orbit.methodText">Proceso técnico.</small></a>
+            <a class="mini-node" href="documentacion.html" data-mini="docs"><span class="node-icon icon-doc" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.docs">Datos</strong><small data-i18n="orbit.docsText">CAD, CAN y HV.</small></a>
+
+          </div>
+        </div>
+
+        <div class="language-widget">
+          <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu" aria-label="Seleccionar idioma" data-i18n-aria-label="nav.language">
+            <span class="planet-icon" aria-hidden="true"></span>
+            <span class="current-lang">ES</span>
+          </button>
+          <div id="language-menu" class="language-menu" role="menu">
+            <button type="button" data-lang="es" role="menuitem">ES Español</button>
+            <button type="button" data-lang="en" role="menuitem">EN English</button>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="landing-stage" aria-label="Landing de secciones" data-label-en="Section overview">
+        <div class="landing-ribbon-shell" aria-label="Navegación por secciones" data-label-en="Section navigation">
+          <button class="ribbon-control ribbon-control-prev" type="button" data-ribbon-control="prev" aria-label="Mover cinta a la izquierda" data-i18n-aria-label="ribbon.prev">
+            <span aria-hidden="true"></span>
+          </button>
+          <div class="landing-ribbon-track" data-infinite-ribbon>
+            <article class="landing-card orbit-card" data-ribbon-card>
+              <div class="card-copy">
+                <p class="eyebrow" data-i18n="card.orbitEyebrow">Mapa vivo</p>
+                <h2 data-i18n="card.orbitTitle">Orbita de navegación dentro de la cinta.</h2>
+                <p data-i18n="card.orbitText">Los nodos enlazan con cada pagina desarrollada y mantienen el gesto visual distintivo de la versión.</p>
+              </div>
+              <div class="landing-orbit" aria-label="Orbita principal" data-label-en="Main orbit">
+                <span class="orbit-core"><strong>HV</strong><small data-i18n="orbit.core">Arquitectura</small></span>
+                <span class="orbit-ring ring-one" aria-hidden="true"></span>
+                <span class="orbit-ring ring-two" aria-hidden="true"></span>
+                <a class="orbit-node" href="sistemas.html" data-orbit="systems"><span class="node-icon icon-stack" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.systems">Sistemas</strong></a>
+                <a class="orbit-node" href="aplicaciones.html" data-orbit="apps"><span class="node-icon icon-grid" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.apps">Aplicaciones</strong></a>
+                <a class="orbit-node" href="metodo.html" data-orbit="method"><span class="node-icon icon-flow" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.method">Metodo</strong></a>
+                <a class="orbit-node" href="documentacion.html" data-orbit="docs"><span class="node-icon icon-doc" aria-hidden="true"><i></i><i></i><i></i></span><strong data-i18n="orbit.docs">Datos</strong></a>
+
+              </div>
+            </article>
+
+            <a class="landing-card section-card systems-card" href="sistemas.html" data-ribbon-card>
+              <div class="section-visual battery-visual" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div>
+                <p class="eyebrow" data-i18n="card.systemsEyebrow">Sistemas</p>
+                <h2 data-i18n="card.systemsTitle">Packs, BMS y arquitectura modular.</h2>
+                <p data-i18n="card.systemsText">Vista rápida de familias NMC, LFP y control multipack antes de entrar en la ficha técnica desarrollada.</p>
+                <span class="card-cta" data-i18n="card.openSystems">Abrir sistemas</span>
+              </div>
+            </a>
+
+            <a class="landing-card section-card apps-card" href="aplicaciones.html" data-ribbon-card>
+              <div class="section-visual apps-visual" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div>
+                <p class="eyebrow" data-i18n="card.appsEyebrow">Aplicaciones</p>
+                <h2 data-i18n="card.appsTitle">Sectores electrificados sin saturar la lectura.</h2>
+                <p data-i18n="card.appsText">Autobus, marino, agrícola, vehículo ligero, carga móvil y ferrocarril organizados como escenarios.</p>
+                <span class="card-cta" data-i18n="card.openApps">Abrir aplicaciones</span>
+              </div>
+            </a>
+
+            <a class="landing-card section-card method-card" href="metodo.html" data-ribbon-card>
+              <div class="section-visual method-visual" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div>
+                <p class="eyebrow" data-i18n="card.methodEyebrow">Metodo</p>
+                <h2 data-i18n="card.methodTitle">Del encaje técnico a la propuesta viable.</h2>
+                <p data-i18n="card.methodText">Un recorrido mas claro para entender requisitos, integración, validación y soporte inicial.</p>
+                <span class="card-cta" data-i18n="card.openMethod">Abrir metodo</span>
+              </div>
+            </a>
+
+            <a class="landing-card section-card docs-card" href="documentacion.html" data-ribbon-card>
+              <div class="section-visual docs-visual" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div>
+                <p class="eyebrow" data-i18n="card.docsEyebrow">Documentación</p>
+                <h2 data-i18n="card.docsTitle">Datos técnicos listos para pedir y revisar.</h2>
+                <p data-i18n="card.docsText">CAD, CAN, HV, OPS y checklist de solicitud para equipos técnicos.</p>
+                <span class="card-cta" data-i18n="card.openDocs">Abrir documentación</span>
+              </div>
+            </a>
+
+          </div>
+          <button class="ribbon-control ribbon-control-next" type="button" data-ribbon-control="next" aria-label="Mover cinta a la derecha" data-i18n-aria-label="ribbon.next">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <button class="scroll-top" type="button" aria-label="Volver al inicio" data-i18n-aria-label="scroll.top">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5l-7 7h4v7h6v-7h4l-7-7z"></path></svg>
+    </button>
+
+    <script src="interfaz.js?v=20261218-1"></script>
+  </body>
+</html>
