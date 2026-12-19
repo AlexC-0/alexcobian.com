@@ -1,6 +1,24 @@
-[25233798ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
-[25833816ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
-[26433813ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
-[37233710ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
-[39033691ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
-[39633692ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159660ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159666ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159672ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159699ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159702ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159704ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159708ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[49159710ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083911ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083926ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083941ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083958ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083971ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083979ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083987ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51083996ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533020ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533029ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533037ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533049ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533053ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533060ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533068ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9
+[51533078ms] [ERROR] Ignored unknown DIL props on <box>: onClick, onHover @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.a5a3abb207.js:9

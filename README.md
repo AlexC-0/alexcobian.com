@@ -38,7 +38,10 @@ El español del HTML es la fuente inicial de las traducciones. Así se evita dup
 su contenido en JavaScript y se conserva el contenido y las descargas sin scripts.
 Para modificar un texto, actualizar el HTML y su clave inglesa en `translations.en`.
 Los atributos accesibles usan `data-i18n-aria-label`, `data-i18n-title` y `data-i18n-alt`.
-Las claves repetidas deben tener el mismo contenido español.
+Cada atributo traducible debe incluir su valor inicial en el HTML. Si falta una
+traducción se usa el valor español. Si ambos faltan se omite el atributo. Se
+conservan valores vacíos intencionados como `alt=""`. Las claves repetidas deben
+tener el mismo contenido español.
 
 El selector conserva `portfolio-language` en almacenamiento local cuando está
 disponible. Sin preferencia guardada, usa inglés para navegadores configurados en
@@ -165,12 +168,27 @@ accesibilidad o rendimiento ni ejecuta las suites de las aplicaciones enlazadas.
 
 GitHub Pages publica desde `main` mediante `pages build and deployment` con el
 dominio indicado en `CNAME`. El repositorio carece de un flujo de publicación
-propio. La versión pública consultada antes de esta ampliación mostraba diez
-fichas. Esta comprobación local no publica cambios.
+propio.
 
-Tras actualizar la rama remota, contrastar el commit con la ejecución de Pages.
-En el dominio, revisar ambos idiomas, las 19 fichas, los casos, las vistas,
-las rutas y los hashes de los dos documentos descargados.
+### Comprobación del 19 de diciembre de 2026
+
+- **Dominio público.** La [publicación de la ampliación](https://github.com/AlexC-0/alexcobian.com/actions/runs/50461155359)
+  de [`273e863`](https://github.com/AlexC-0/alexcobian.com/commit/273e863aae2d70ecc81970de677fd64aeab3ca72)
+  finalizó correctamente. Se verificaron 19 fichas y 17 controles para explorar
+  proyectos. En español el selector tenía el nombre accesible `null`.
+- **Descargas públicas.** Los cuatro enlaces entregaron los documentos originales.
+  Los GET directos de PDF y Word respondieron con HTTP 200 sin redirecciones.
+  Se comprobaron los tipos de contenido, la apertura del PDF y la estructura
+  ZIP/XML del Word. Los tamaños y SHA-256 coinciden con la tabla de CV y con Git.
+- **Corrección local.** Se comprobó el selector con «Seleccionar idioma» y
+  «Select language», teclado, Escape y recarga. Se verificaron los enlaces
+  directos a Inventario, Compras, Tarifas y Sincronización tras la carga de las
+  fuentes. Los registros de `/.playwright-mcp/` quedan excluidos mediante
+  `.gitignore`.
+- **Tras la siguiente publicación.** Confirmar la ejecución de Pages, la nueva
+  versión de `app.js`, el nombre del selector en ambos idiomas, la posición de
+  las fichas al recargar, las demostraciones y las descargas. Comprobar que el
+  registro retirado ya no figura en el árbol publicado.
 
 Documentar funcionalidades, decisiones, comprobaciones y limitaciones con
 redacción neutral. Conservar licencias, referencias técnicas, créditos

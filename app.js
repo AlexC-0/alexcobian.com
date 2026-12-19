@@ -7,11 +7,25 @@
   document.querySelectorAll("[data-i18n]").forEach(function (node) {
     spanish[node.dataset.i18n] = node.textContent.trim();
   });
-  ["aria-label", "title", "alt"].forEach(function (attribute) {
-    document.querySelectorAll("[data-i18n-" + attribute + "]").forEach(function (node) {
-      spanish[node.getAttribute("data-i18n-" + attribute)] = node.getAttribute(attribute);
+
+  function forEachTranslatedAttribute(visit) {
+    ["aria-label", "title", "alt"].forEach(function (attribute) {
+      const marker = "data-i18n-" + attribute;
+      document.querySelectorAll("[" + marker + "]").forEach(function (node) {
+        visit(node, attribute, node.getAttribute(marker));
+      });
     });
+  }
+
+  function validAttributeText(value) {
+    return typeof value === "string" && value !== "null" && value !== "undefined";
+  }
+
+  forEachTranslatedAttribute(function (node, attribute, key) {
+    const value = node.getAttribute(attribute);
+    if (validAttributeText(value)) spanish[key] = value;
   });
+
   const translations = { es: spanish, en: {
     "pageTitle": "Alex Cobián Benito | Salesforce Developer · Fullstack / Backend",
     "pageDescription": "Salesforce developer with after-sales, warranty and pricing integration projects. Fullstack / Backend development, APIs and data validation.",
@@ -292,22 +306,13 @@
       }
     });
 
-    document.querySelectorAll("[data-i18n-aria-label]").forEach(function (node) {
-      const key = node.dataset.i18nAriaLabel;
-      if (Object.prototype.hasOwnProperty.call(dict, key)) {
-        node.setAttribute("aria-label", dict[key]);
+    forEachTranslatedAttribute(function (node, attribute, key) {
+      const value = validAttributeText(dict[key]) ? dict[key] : spanish[key];
+      if (validAttributeText(value)) {
+        node.setAttribute(attribute, value);
+      } else {
+        node.removeAttribute(attribute);
       }
-    });
-
-    document.querySelectorAll("[data-i18n-title]").forEach(function (node) {
-      const key = node.dataset.i18nTitle;
-      if (Object.prototype.hasOwnProperty.call(dict, key)) {
-        node.setAttribute("title", dict[key]);
-      }
-    });
-
-    document.querySelectorAll("[data-i18n-alt]").forEach(function (node) {
-      node.alt = dict[node.dataset.i18nAlt] || "";
     });
 
     document.documentElement.lang = activeLanguage;
@@ -451,10 +456,34 @@
     setOffset();
   }
 
+  function alignInitialProject() {
+    const project = document.getElementById(location.hash.slice(1));
+    if (!project?.matches("#proyectos .project-card")) return;
+    if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") return;
+
+    // Let navigation or manual scrolling take precedence while fonts load.
+    const pending = new AbortController();
+    const cancel = () => pending.abort();
+    ["wheel", "pointerdown", "touchstart", "keydown", "hashchange"].forEach(function (event) {
+      window.addEventListener(event, cancel, { passive: true, signal: pending.signal });
+    });
+
+    window.addEventListener("load", async function () {
+      await document.fonts.ready;
+      requestAnimationFrame(function () {
+        if (!pending.signal.aborted && project.matches(":target")) {
+          project.scrollIntoView({ behavior: "instant" });
+        }
+        cancel();
+      });
+    }, { once: true, signal: pending.signal });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     setupProfilePhoto();
     setupScrollTop();
     setupLanguageSwitcher();
     setupAnchorOffset();
+    alignInitialProject();
   });
 })();
